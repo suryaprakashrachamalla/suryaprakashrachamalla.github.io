@@ -9,7 +9,7 @@
 <meta name="keywords" content="Rachamalla Surya Prakash, Surya Prakash Rachamalla, Surya Rachamalla, Surya Prakash MVSR, MVSR Engineering College, developer portfolio, multimodal transformer, pneumonia detection">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://suryaprakashrachamalla.github.io/">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#fcfcf9">
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Rachamalla Surya Prakash — Developer & ML Researcher">
@@ -71,267 +71,244 @@
   ]
 }
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' fill='%23c6f36b' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})()</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23fcfcf9'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' fill='%237a1f1f' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+SC:wght@500;700&family=Alegreya+Sans:wght@400;500&family=Inconsolata:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}]})"></script>
 <style>
   :root{
-    --bg:#0b0b0c; --bg2:#121214; --line:#232326; --text:#ececee; --muted:#8e8e96;
-    --accent:#c6f36b; --accent-dim:rgba(198,243,107,.12);
-    --serif:"Instrument Serif",Georgia,serif; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+    color-scheme: light dark;
+    --bg:#fcfcf9; --text:#151515; --muted:#5c5c5c;
+    --link:#123e6b; --link-hover:#eef4fb;
+    --accent:#7a1f1f; --border:#cfcfc8;
+    --btn:#f3f3ee; --btn-hover:#e7e7e0;
+    --sel:#dbe8f7;
+    --serif:"Alegreya",Georgia,serif;
+    --sc:"Alegreya SC",Georgia,serif;
+    --sans:"Alegreya Sans",system-ui,sans-serif;
+    --mono:"Inconsolata",ui-monospace,monospace;
+    /* hand-drawn fleuron: two scrolls around a diamond */
+    --ornament:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 30'%3E%3Cg fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4 15 H88 C96 15 100 7 92 5 C85 3 82 12 90 14'/%3E%3Cpath d='M236 15 H152 C144 15 140 23 148 25 C155 27 158 18 150 16'/%3E%3Cpath d='M100 15 C106 9 112 9 116 15'/%3E%3Cpath d='M140 15 C134 21 128 21 124 15'/%3E%3C/g%3E%3Cpath d='M120 5 L128 15 L120 25 L112 15 Z' fill='%23000'/%3E%3Ccircle cx='20' cy='15' r='2.6'/%3E%3Ccircle cx='220' cy='15' r='2.6'/%3E%3C/svg%3E");
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  ::selection{background:var(--accent);color:#000}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  :root[data-theme="dark"]{
+    --bg:#17171b; --text:#d9d9d4; --muted:#9a9a95;
+    --link:#8fb6e6; --link-hover:#1d2634;
+    --accent:#e39a92; --border:#3a3a3e;
+    --btn:#232328; --btn-hover:#2d2d33; --sel:#2a3a52;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#17171b; --text:#d9d9d4; --muted:#9a9a95;
+      --link:#8fb6e6; --link-hover:#1d2634;
+      --accent:#e39a92; --border:#3a3a3e;
+      --btn:#232328; --btn-hover:#2d2d33; --sel:#2a3a52;
+    }
+  }
+
+  html{font-size:15px;scroll-behavior:smooth}
+  body{margin:4rem auto;max-width:1080px;background:var(--bg);color:var(--text);font-family:var(--serif);font-weight:440;counter-reset:sn;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--sel)}
+  main,footer{margin-left:2rem;margin-right:26rem}
+
+  a{color:var(--link);text-decoration:none;border-radius:3px;transition:background .2s}
+  a:hover{background:var(--link-hover)}
+  :focus-visible{outline:2px solid var(--link);outline-offset:2px}
+
+  /* title block */
+  header{text-align:center;margin-bottom:2.8rem}
+  h1,h2,.sc{font-family:var(--sc)}
+  h1{font-weight:500;font-size:2.8rem;line-height:1.05;letter-spacing:.05rem;margin:0 auto .7rem;max-width:32rem}
+  h1::before,.ornament{content:"";display:block;width:8rem;aspect-ratio:8/1;margin:0 auto 1.3rem;background:var(--text);
+    -webkit-mask:var(--ornament) center/contain no-repeat;mask:var(--ornament) center/contain no-repeat}
+  .ornament{margin:3.4rem auto 2.4rem}
+  .subtitle{display:block;font-style:italic;font-size:1.4rem;max-width:30rem;margin:0 auto}
+
+  h2{font-size:1.6rem;font-weight:700;line-height:1;letter-spacing:-.02rem;margin:2.6rem 0 .8rem}
+  h2 .anchor{opacity:0;color:inherit;font-size:1.3rem;padding:0 .4rem;transition:opacity .2s}
+  h2:hover .anchor{opacity:1}
+  h2 .anchor:hover{background:none}
+  h3{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.5rem;margin:1.8rem 0 .5rem}
+
+  main :is(p,li,dd){font-size:1.4rem;line-height:2rem;margin:0 0 1.2rem;hyphens:auto}
+  main ul{padding-left:1.4rem}
+  main li{margin-bottom:.4rem}
+  main li::marker{color:var(--accent)}
+  .lead::first-letter{float:left;font-family:var(--sc);font-size:4.4rem;line-height:3.6rem;padding:.35rem .5rem 0 0;color:var(--accent)}
+  .smallcaps{font-family:var(--sc);text-transform:lowercase;letter-spacing:.03rem}
+  .stack{font-family:var(--mono);font-size:1.15rem;color:var(--muted)}
+  code{font-family:var(--mono);color:var(--accent);font-weight:530;font-size:1.3rem}
+
+  /* sidenotes */
+  .sn-ref{counter-increment:sn}
+  .sn-ref::after{content:counter(sn);font-size:.7em;vertical-align:super;line-height:0;color:var(--accent);margin-left:1px}
+  .side{float:right;clear:right;width:21rem;margin-right:-24rem;padding-top:.2rem;margin-bottom:.8rem;position:relative;font-size:1.1rem;line-height:1.55rem}
+  .side.num::before{content:counter(sn) " ";color:var(--accent);font-size:.8em;vertical-align:super;line-height:0}
+  .side .label{display:block;font-family:var(--sc);text-transform:lowercase;letter-spacing:.03rem;color:var(--muted)}
+  .monogram{display:grid;place-items:center;width:9rem;aspect-ratio:1;border:1px solid var(--border);border-radius:50%;font-family:var(--sc);font-size:3.4rem;color:var(--accent);margin-bottom:.6rem}
+
+  /* math */
+  .eq{margin:1.8rem 0;font-size:1.2rem;overflow-x:auto;overflow-y:hidden}
+  .katex{font-size:1.1em}
+
+  /* booktabs table */
+  table{font-family:var(--sans);border-collapse:collapse;font-size:1.2rem;border-block:2px solid var(--text);margin:1.4rem 0;width:100%}
+  th{text-align:left;font-weight:500;padding:.5rem 1rem .4rem 0;border-bottom:1px solid var(--text)}
+  td{padding:.4rem 1rem .4rem 0;vertical-align:top}
+  tbody tr:first-child td{padding-top:.6rem}
 
   /* nav */
-  nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(11,11,12,.75);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .logo{font-family:var(--mono);font-size:14px;letter-spacing:.02em}
-  .logo b{color:var(--accent);font-weight:500}
-  .links{display:flex;gap:26px;font-size:14px;color:var(--muted)}
-  .links a:hover{color:var(--text)}
+  nav ul{list-style:none;padding:0;margin:4rem 0 .4rem;display:flex;flex-wrap:wrap;align-items:center;gap:1.4rem}
+  nav li{margin:0!important;font-size:1.2rem!important}
+  nav a{color:var(--text);text-transform:uppercase;font-weight:500;font-size:1.2rem}
+  nav a:hover{background:none;color:var(--accent)}
+  nav .toggle{margin-left:auto!important}
+  .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;padding:0;color:var(--text);background:var(--btn);border:1px solid var(--border);border-radius:50%;cursor:pointer;transition:background .2s}
+  .theme-toggle:hover{background:var(--btn-hover)}
+  .theme-toggle svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .icon-moon{display:none}
+  :root[data-theme="dark"] .icon-moon{display:block}
+  :root[data-theme="dark"] .icon-sun{display:none}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .icon-moon{display:block}
+    :root:not([data-theme="light"]) .icon-sun{display:none}
+  }
+  .top-nav ul{margin-top:0;margin-bottom:3rem;justify-content:center}
 
-  /* hero */
-  .hero{padding:110px 0 90px;border-bottom:1px solid var(--line)}
-  .tag{font-family:var(--mono);font-size:12.5px;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
-  .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
-  h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,8vw,96px);line-height:1;letter-spacing:-.02em;margin:26px 0 28px}
-  h1 em{color:var(--muted)}
-  .lede{max-width:620px;font-size:18px;color:var(--muted)}
-  .lede strong{color:var(--text);font-weight:500}
-  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:500;border:1px solid var(--line);transition:.2s}
-  .btn:hover{border-color:var(--muted)}
-  .btn.primary{background:var(--accent);color:#0b0b0c;border-color:var(--accent)}
-  .btn.primary:hover{filter:brightness(1.08)}
-  .btn svg{width:16px;height:16px}
-
-  /* sections */
-  section{padding:90px 0;border-bottom:1px solid var(--line)}
-  .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:48px}
-  .num{font-family:var(--mono);font-size:13px;color:var(--accent)}
-  h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,52px);letter-spacing:-.01em;line-height:1.05}
-
-  /* about */
-  .about{display:grid;grid-template-columns:200px 1fr;gap:56px;align-items:start}
-  .avatar{width:200px;aspect-ratio:1;border-radius:16px;border:1px solid var(--line);display:grid;place-items:center;font-family:var(--serif);font-size:88px;color:var(--accent);background:radial-gradient(circle at 30% 25%,var(--accent-dim),var(--bg2) 70%)}
-  .about p{font-size:17px;color:var(--muted);margin-bottom:18px;max-width:640px}
-  .about p strong{color:var(--text);font-weight:500}
-  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:32px}
-  .fact{background:var(--bg);padding:18px 20px}
-  .fact span{display:block;font-family:var(--mono);font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
-
-  /* research */
-  .paper{display:block;border:1px solid var(--line);border-radius:16px;padding:40px;background:linear-gradient(135deg,var(--accent-dim),transparent 55%);transition:.25s}
-  .paper:hover{border-color:#3a3a40}
-  .paper .meta{font-family:var(--mono);font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:20px}
-  .paper .meta b{color:var(--accent);font-weight:500}
-  .paper h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin-bottom:18px;max-width:860px}
-  .paper .authors{color:var(--muted);font-size:15px;margin-bottom:24px}
-  .paper .authors u{color:var(--text);text-decoration:none;border-bottom:1px solid var(--accent)}
-  .paper .kw{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-  .chip{font-family:var(--mono);font-size:12px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
-  .paper-links{display:flex;gap:12px;flex-wrap:wrap}
-
-  /* projects */
-  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-  .card{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:30px;background:var(--bg2);transition:.25s;min-height:300px}
-  .card:hover{border-color:#3a3a40;transform:translateY(-3px)}
-  .card.feature{grid-column:1/-1;min-height:0}
-  .card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;font-family:var(--mono);font-size:12px;color:var(--muted)}
-  .card .arrow{transition:.2s;color:var(--muted)}
-  .card:hover .arrow{color:var(--accent);transform:translate(3px,-3px)}
-  .card h3{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.1;margin-bottom:6px}
-  .card .sub{color:var(--accent);font-size:14px;margin-bottom:16px}
-  .card p{color:var(--muted);font-size:15px;margin-bottom:22px}
-  .card .stack{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
-  .card .live{position:absolute;top:28px;right:56px;font-family:var(--mono);font-size:11px;color:var(--accent)}
-  .feature-body{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
-  .feature ul{list-style:none;color:var(--muted);font-size:14.5px}
-  .feature li{padding:9px 0;border-bottom:1px dashed var(--line)}
-  .feature li::before{content:"→ ";color:var(--accent);font-family:var(--mono)}
-
-  /* skills */
-  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .skill-col{background:var(--bg);padding:26px}
-  .skill-col h4{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px}
-  .skill-col li{list-style:none;font-size:15px;padding:4px 0;color:var(--text)}
-
-  /* contact */
-  .contact{text-align:center;padding:120px 0}
-  .contact h2{font-size:clamp(42px,7vw,80px);margin-bottom:20px}
-  .contact h2 em{color:var(--accent)}
-  .contact p{color:var(--muted);margin-bottom:44px}
-  .socials{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:820px;margin:0 auto}
-  .social{border:1px solid var(--line);border-radius:14px;padding:22px 16px;text-align:left;transition:.2s}
-  .social:hover{border-color:var(--accent);background:var(--accent-dim)}
-  .social span{display:block;font-family:var(--mono);font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
-  .social b{font-weight:500;font-size:14.5px;word-break:break-all}
-
-  footer{padding:30px 0;font-family:var(--mono);font-size:12px;color:var(--muted)}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-
-  .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-  .js .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  footer{border-top:1px solid var(--text);margin-top:2rem}
+  footer p{font-size:1.1rem;line-height:1.5;margin:.6rem 0}
 
   @media (max-width:860px){
-    .links{display:none}
-    .about{grid-template-columns:1fr;gap:28px}
-    .avatar{width:120px;font-size:52px}
-    .grid,.feature-body{grid-template-columns:1fr}
-    .skills{grid-template-columns:repeat(2,1fr)}
-    .socials{grid-template-columns:repeat(2,1fr)}
-    .facts{grid-template-columns:1fr}
-    .paper{padding:28px}
+    html{font-size:14px}
+    body{margin:2.2rem auto;max-width:600px}
+    main,footer{margin:0 1.2rem}
+    .side{float:none;display:block;width:auto;margin:.6rem 0 1rem;padding:.5rem .7rem;border:1px solid var(--border);border-left:3px solid var(--border)}
+    .monogram{width:6rem;font-size:2.2rem}
+    .top-nav ul{gap:1rem}
+    .eq{font-size:.95rem}
   }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  @media print{.theme-toggle{display:none}}
 </style>
 </head>
 <body>
-<script>document.documentElement.classList.add('js')</script>
+<main>
 
-<nav>
-  <div class="wrap">
-    <a href="#" class="logo">surya<b>.</b>prakash</a>
-    <div class="links">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="tag">Open to internships &amp; collaborations</div>
-    <h1>Rachamalla<br>Surya Prakash <em>—</em><br><em>builds AI tools &amp; full-stack apps.</em></h1>
-    <p class="lede">Engineering student at <strong>MVSR Engineering College</strong> and published researcher in <strong>multimodal deep learning</strong>. I ship desktop apps for AI agents, production web platforms, and voice AI systems.</p>
-    <div class="cta">
-      <a class="btn primary" href="#work">View my work ↓</a>
-      <a class="btn" href="https://github.com/suryaprakashrachamalla" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/suryaprakashrachamalla/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
+<header>
+  <h1>Rachamalla Surya Prakash</h1>
+  <span class="subtitle">Developer · ML Researcher · MVSR</span>
 </header>
 
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="num">01</span><h2>About</h2></div>
-    <div class="about reveal">
-      <div class="avatar" role="img" aria-label="Surya Prakash monogram">SP</div>
-      <div>
-        <p>I'm <strong>Surya Prakash Rachamalla</strong>, a developer who likes working where <strong>machine learning meets real products</strong>. My research looks at how transformers can stay reliable when part of the input is missing. On the engineering side I build things end to end: native desktop shells, REST APIs, databases, CI/CD and cloud deploys.</p>
-        <p>Recently I've been building <strong>Carnival</strong>, a macOS app for running and supervising many AI coding agents in one window, along with web platforms that real users sign up on and use.</p>
-        <div class="facts">
-          <div class="fact"><span>College</span>MVSR Engineering College</div>
-          <div class="fact"><span>Publication</span>IJDDT · Vol 16, Issue 6</div>
-          <div class="fact"><span>ORCID</span>0009-0007-3274-8098</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<nav class="top-nav" aria-label="Sections">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#work">Projects</a></li>
+    <li><a href="#toolkit">Toolkit</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
-<section id="research">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="num">02</span><h2>Research</h2></div>
-    <div class="paper reveal">
-      <div class="meta"><b>Peer-reviewed article</b><span>International Journal of Drug Delivery Technology</span><span>Vol. 16 · Issue 6 · Article 155</span></div>
-      <h3>A Modality-Dropout Cross-Attention Transformer for Robust Pneumonia Detection Using Chest X-Ray Images and Clinical Notes</h3>
-      <p class="authors">Sowjanya Jindam, Aniketh Chittiprolu, Sathwika Reddy Gundra, Hari Shankar Punna, <u>Rachamalla Surya Prakash</u></p>
-      <div class="kw">
-        <span class="chip">Multimodal learning</span><span class="chip">Cross-attention</span><span class="chip">Transformers</span><span class="chip">Modality dropout</span><span class="chip">Medical imaging</span><span class="chip">Clinical NLP</span>
-      </div>
-      <div class="paper-links">
-        <a class="btn primary" href="https://impactfactor.org/PDF/IJDDT/16/IJDDT,Vol16,Issue6,Article155.pdf" target="_blank" rel="noopener">Read the PDF ↗</a>
-        <a class="btn" href="https://ijddt.com/abstract/16/IJDDT,Vol16,Issue6,Article155.html" target="_blank" rel="noopener">Abstract</a>
-        <a class="btn" href="https://ijddt.com/volume16issue6/" target="_blank" rel="noopener">Journal issue</a>
-        <a class="btn" href="https://orcid.org/0009-0007-3274-8098" target="_blank" rel="noopener">ORCID</a>
-      </div>
-    </div>
-  </div>
-</section>
+<p class="lead"><span class="side">
+    <span class="monogram" role="img" aria-label="Surya Prakash monogram">SP</span>
+    <span class="label">currently</span>Engineering student at MVSR Engineering College, Hyderabad. Open to internships &amp; research collaborations.
+  </span>This website collects the things I build and study: AI tools, full-stack apps, and research on how multimodal transformers keep working when part of their input goes missing.</p>
 
-<section id="work">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="num">03</span><h2>Selected work</h2></div>
-    <div class="grid">
+<div class="eq">$$
+\Large
+\mathbf{z} = \operatorname{softmax}\!\left(\frac{Q_{\text{img}}\,K_{\text{txt}}^{\top}}{\sqrt{d_k}}\right)\!\left(\mathbf{m}\odot V_{\text{txt}}\right),
+\quad \mathbf{m}\sim\operatorname{Bernoulli}(1-p)
+$$</div>
 
-      <a class="card feature reveal" href="https://github.com/suryaprakashrachamalla/aifeista" target="_blank" rel="noopener">
-        <div class="top"><span>Desktop app · macOS · v0.1.0</span><span class="arrow">↗</span></div>
-        <div class="feature-body">
-          <div>
-            <h3>Carnival</h3>
-            <div class="sub">One window for every AI agent you run</div>
-            <p>A native macOS app for running Claude Code, Codex CLI, Gemini CLI and OpenCode side by side. You can approve their permission prompts in one place, send one instruction to all of them, and hand heavy jobs to a bigger machine over SSH or Tailscale. It ships as a self-contained .dmg/.pkg with a bundled Node runtime.</p>
-            <div class="stack"><span class="chip">TypeScript</span><span class="chip">Node</span><span class="chip">Native desktop shell</span><span class="chip">Multi-agent orchestration</span></div>
-          </div>
-          <ul>
-            <li>Agent Manager showing each agent's live status: typing, waiting on you, done</li>
-            <li>Five work modes: Standard, Orchestrator, Codeforge, Spark, Artisan</li>
-            <li>Animated pixel-art "studio worlds" where characters mirror what each agent is doing</li>
-            <li>Change the UI by describing it in plain English, with one-click rollback</li>
-            <li>Scheduled automations and hands-free voice control</li>
-          </ul>
-        </div>
-      </a>
+<p>You can read <a href="#research">my paper</a>, browse <a href="#work">my projects</a>, or find me on <a href="https://github.com/suryaprakashrachamalla" target="_blank" rel="noopener">GitHub</a> and <a href="https://www.linkedin.com/in/suryaprakashrachamalla/" target="_blank" rel="noopener">LinkedIn</a>.</p>
 
-      <a class="card reveal" href="https://github.com/suryaprakashrachamalla/fest" target="_blank" rel="noopener">
-        <div class="top"><span>Full-stack · Production</span><span class="arrow">↗</span></div>
-        <h3>Fest</h3>
-        <div class="sub">College fest registration platform</div>
-        <p>A registration system for college fests. The API runs on Bun, Express and Prisma over PostgreSQL. The React 19 frontend scans QR codes for check-in, and data can optionally sync to Google Sheets. It's containerized with Docker and deploys to AWS ECS through GitHub Actions.</p>
-        <div class="stack"><span class="chip">React 19</span><span class="chip">Bun</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">AWS ECS</span></div>
-      </a>
+<div class="ornament" role="presentation"></div>
 
-      <a class="card reveal" href="https://github.com/suryaprakashrachamalla/Voice-AI-agent" target="_blank" rel="noopener">
-        <div class="top"><span>Voice AI · Backend</span><span class="arrow">↗</span></div>
-        <h3>Voice AI Agent</h3>
-        <div class="sub">Telephony agent over Twilio</div>
-        <p>A phone-call AI agent that streams audio over WebSockets through Twilio. It handles bulk CSV uploads of contacts, validates phone numbers, and stores data with Prisma. Built in TypeScript and tested with Vitest.</p>
-        <div class="stack"><span class="chip">TypeScript</span><span class="chip">Twilio</span><span class="chip">WebSockets</span><span class="chip">Prisma</span><span class="chip">Vitest</span></div>
-      </a>
+<h2 id="about">About<a class="anchor" href="#about" aria-label="Link to About">§</a></h2>
 
-    </div>
-  </div>
-</section>
+<p>I'm <strong>Surya Prakash Rachamalla</strong>, a developer who likes working where <em>machine learning meets real products</em>. My research looks at how transformers can stay reliable when part of the input is missing.<span class="sn-ref"></span><span class="side num">The equation above is the idea in one line: image tokens attend to clinical-note tokens, and during training whole modalities are randomly dropped so the model learns not to depend on either one.</span> On the engineering side I build things end to end: native desktop shells, REST APIs, databases, CI/CD and cloud deploys.</p>
 
-<section id="skills">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="num">04</span><h2>Toolkit</h2></div>
-    <div class="skills reveal">
-      <div class="skill-col"><h4>Languages</h4><ul><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>Python</li></ul></div>
-      <div class="skill-col"><h4>Frontend</h4><ul><li>React</li><li>Tailwind CSS</li><li>Vite</li><li>React Router</li></ul></div>
-      <div class="skill-col"><h4>Backend &amp; Cloud</h4><ul><li>Node · Bun · Express</li><li>PostgreSQL · Prisma</li><li>Docker · AWS ECS</li><li>GitHub Actions CI/CD</li></ul></div>
-      <div class="skill-col"><h4>AI / ML</h4><ul><li>Transformers</li><li>Multimodal fusion</li><li>AI agents &amp; LLM tooling</li><li>Voice AI (Twilio)</li></ul></div>
-    </div>
-  </div>
-</section>
+<p>Recently I've been building <a href="#carnival">Carnival</a>, a macOS app for running and supervising many AI coding agents in one window, along with web platforms that real users sign up on and use.</p>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <h2 class="reveal">Let's build <em>something</em>.</h2>
-    <p class="reveal">I'm open to internships, research collaborations and interesting projects.</p>
-    <div class="socials reveal">
-      <a class="social" href="https://github.com/suryaprakashrachamalla" target="_blank" rel="noopener"><span>GitHub</span><b>suryaprakashrachamalla</b></a>
-      <a class="social" href="https://www.linkedin.com/in/suryaprakashrachamalla/" target="_blank" rel="noopener"><span>LinkedIn</span><b>suryaprakashrachamalla</b></a>
-      <a class="social" href="https://leetcode.com/u/Surya_Rachamalla/" target="_blank" rel="noopener"><span>LeetCode</span><b>Surya_Rachamalla</b></a>
-      <a class="social" href="https://orcid.org/0009-0007-3274-8098" target="_blank" rel="noopener"><span>ORCID</span><b>0009-0007-3274-8098</b></a>
-    </div>
-  </div>
-</section>
+<h2 id="research">Research<a class="anchor" href="#research" aria-label="Link to Research">§</a></h2>
+
+<p><span class="side"><span class="label">published in</span><em>International Journal of Drug Delivery Technology</em>, Vol. 16, Issue 6, Article 155.<br><span class="label">orcid</span><a href="https://orcid.org/0009-0007-3274-8098" target="_blank" rel="noopener">0009-0007-3274-8098</a></span><em>A Modality-Dropout Cross-Attention Transformer for Robust Pneumonia Detection Using Chest X-Ray Images and Clinical Notes.</em> Sowjanya Jindam, Aniketh Chittiprolu, Sathwika Reddy Gundra, Hari Shankar Punna, and <strong>Rachamalla Surya Prakash</strong>.</p>
+
+<p>The model fuses chest X-rays with clinical notes through cross-attention and is trained with modality dropout, so it still makes sound predictions when one of the two inputs is unavailable.</p>
+
+<p class="stack">multimodal learning · cross-attention · transformers · modality dropout · medical imaging · clinical NLP</p>
+
+<p><a href="https://impactfactor.org/PDF/IJDDT/16/IJDDT,Vol16,Issue6,Article155.pdf" target="_blank" rel="noopener">Read the PDF</a> · <a href="https://ijddt.com/abstract/16/IJDDT,Vol16,Issue6,Article155.html" target="_blank" rel="noopener">Abstract</a> · <a href="https://ijddt.com/volume16issue6/" target="_blank" rel="noopener">Journal issue</a></p>
+
+<h2 id="work">Projects<a class="anchor" href="#work" aria-label="Link to Projects">§</a></h2>
+
+<h3 id="carnival"><a href="https://github.com/suryaprakashrachamalla/aifeista" target="_blank" rel="noopener">Carnival</a></h3>
+<p><span class="side"><span class="label">desktop · macOS · v0.1.0</span><span class="stack">TypeScript · Node · native desktop shell · multi-agent orchestration</span></span>One window for every AI agent you run. Carnival is a native macOS app for running Claude Code, Codex CLI, Gemini CLI and OpenCode side by side. You can approve their permission prompts in one place, send one instruction to all of them, and hand heavy jobs to a bigger machine over SSH or Tailscale. It ships as a self-contained <code>.dmg</code>/<code>.pkg</code> with a bundled Node runtime.</p>
+<ul>
+  <li>An Agent Manager showing each agent's live status: typing, waiting on you, done.</li>
+  <li>Five work modes: Standard, Orchestrator, Codeforge, Spark, Artisan.</li>
+  <li>Animated pixel-art "studio worlds" where characters mirror what each agent is doing.</li>
+  <li>Change the UI by describing it in plain English, with one-click rollback.</li>
+  <li>Scheduled automations and hands-free voice control.</li>
+</ul>
+
+<h3><a href="https://github.com/suryaprakashrachamalla/fest" target="_blank" rel="noopener">Fest</a></h3>
+<p><span class="side"><span class="label">full-stack · production</span><span class="stack">React 19 · Bun · Prisma · PostgreSQL · Docker · AWS ECS</span></span>A registration platform for college fests. The API runs on Bun, Express and Prisma over PostgreSQL. The React 19 frontend scans QR codes for check-in, and data can optionally sync to Google Sheets. It's containerized with Docker and deploys to AWS ECS through GitHub Actions.</p>
+
+<h3><a href="https://github.com/suryaprakashrachamalla/Voice-AI-agent" target="_blank" rel="noopener">Voice AI Agent</a></h3>
+<p><span class="side"><span class="label">voice ai · backend</span><span class="stack">TypeScript · Twilio · WebSockets · Prisma · Vitest</span></span>A phone-call AI agent that streams audio over WebSockets through Twilio. It handles bulk CSV uploads of contacts, validates phone numbers, and stores data with Prisma. Built in TypeScript and tested with Vitest.</p>
+
+<h2 id="toolkit">Toolkit<a class="anchor" href="#toolkit" aria-label="Link to Toolkit">§</a></h2>
+
+<table>
+  <thead><tr><th>Area</th><th>Tools</th></tr></thead>
+  <tbody>
+    <tr><td>Languages</td><td>TypeScript, JavaScript, SQL, Python</td></tr>
+    <tr><td>Frontend</td><td>React, Tailwind CSS, Vite, React Router</td></tr>
+    <tr><td>Backend &amp; Cloud</td><td>Node, Bun, Express, PostgreSQL, Prisma, Docker, AWS ECS, GitHub Actions</td></tr>
+    <tr><td>AI / ML</td><td>Transformers, multimodal fusion, AI agents &amp; LLM tooling, voice AI (Twilio)</td></tr>
+  </tbody>
+</table>
+
+<h2 id="contact">Contact<a class="anchor" href="#contact" aria-label="Link to Contact">§</a></h2>
+
+<p>I'm open to internships, research collaborations and interesting projects. Find me on <a href="https://github.com/suryaprakashrachamalla" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.linkedin.com/in/suryaprakashrachamalla/" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://leetcode.com/u/Surya_Rachamalla/" target="_blank" rel="noopener">LeetCode</a> and <a href="https://orcid.org/0009-0007-3274-8098" target="_blank" rel="noopener">ORCID</a>.</p>
+
+<p>Typeset like \(\LaTeX\).</p>
+
+<nav aria-label="Footer">
+  <ul>
+    <li><a href="#">Top</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#work">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li class="toggle">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </li>
+  </ul>
+</nav>
+</main>
 
 <footer>
-  <div class="wrap"><span>© <span id="yr"></span> Rachamalla Surya Prakash</span><span>MVSR Engineering College · Hyderabad</span></div>
+  <p>© <span id="yr"></span> · Rachamalla Surya Prakash · MVSR Engineering College, Hyderabad</p>
 </footer>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var r = document.documentElement, cur = r.getAttribute('data-theme');
+    if (!cur) cur = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    r.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
 </script>
 </body>
 </html>
